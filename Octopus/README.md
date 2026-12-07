@@ -1,0 +1,1 @@
+Trying something new--setting 1mm of kerf on the wazer software instead of offsetting splines
